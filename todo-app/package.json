@@ -1,0 +1,14 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "A modern to-do list application with local storage functionality",
+  "main": "index.html",
+  "keywords": [
+    "todo",
+    "tasks",
+    "local-storage",
+    "productivity"
+  ],
+  "author": "Todo App Team",
+  "license": "MIT"
+}
